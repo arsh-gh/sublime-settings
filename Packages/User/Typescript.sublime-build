@@ -1,0 +1,4 @@
+{
+  "shell_cmd": "npx -c \"tsc --noEmit\"",
+  "working_dir": "$folder",
+}
