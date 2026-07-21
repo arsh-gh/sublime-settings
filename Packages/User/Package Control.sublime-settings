@@ -8,7 +8,9 @@
 		"LSP",
 		"LSP-clangd",
 		"LSP-eslint",
+		"LSP-pylsp",
 		"LSP-typescript",
 		"Package Control",
+		"Pretty JSON",
 	],
 }
