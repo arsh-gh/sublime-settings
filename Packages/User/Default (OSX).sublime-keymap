@@ -1,0 +1,40 @@
+[
+  { 
+    "keys": ["ctrl+shift+space"], 
+    "command": "goto_symbol_in_project",
+  },
+  { 
+    "keys": ["shift", "shift"],
+    "command": "show_overlay", "args": {"overlay": "goto", "show_files": true} },
+  {
+    "keys": ["f12"],
+    "command": "lsp_symbol_definition"
+  },
+  {
+    "keys": ["alt+f7"],
+    "command": "lsp_symbol_references"
+  },
+  { 
+    "keys": ["ctrl+alt+l"],
+    "command": "lsp_format_document"
+  }, 
+  { 
+    "keys": ["shift+f6"],
+    "command": "lsp_symbol_rename"
+  }, 
+  {
+    "keys": ["shift+alt+up"], 
+    "command": "swap_line_up",
+  },
+  { 
+    "keys": ["shift+alt+down"], 
+    "command": "swap_line_down",
+  },
+  { 
+    "keys": ["ctrl+alt+x"], 
+    "command": "lsp_show_diagnostics_panel",
+  },
+
+  { "keys": ["ctrl+left"], "command": "jump_back" },
+  { "keys": ["ctrl+right"], "command": "jump_forward" },
+]

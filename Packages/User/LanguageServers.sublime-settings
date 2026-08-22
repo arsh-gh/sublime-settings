@@ -1,0 +1,16 @@
+{
+    "roslyn": {
+        "enabled": true,
+        "command": [
+            "${home}/.dotnet/tools/roslyn-language-server",
+            "--logLevel",
+            "Warning",
+            "--autoLoadProjects",
+            "--stdio"
+        ],
+        "selector": "source.cs",
+        "syntax_map": {
+            "roslyn-source-generated": "C#.sublime-syntax"
+        }
+    }
+}

@@ -3,3 +3,6 @@ Lib
 Local
 Log
 Trash
+.DS_Store
+Packages/mdpopups
+Packages/sublime_lib
